@@ -1,7 +1,10 @@
 <h1 align="left">Hi, I'm Muhammad Hafizuddin 👋</h1>
 
-**Full-stack developer** building web-based management systems: booking, asset tracking, risk assessment and reporting tools for real organisations.
+**Penolong Pegawai Teknologi Maklumat (FA5)** (Assistant IT Officer) at **Universiti Tun Hussein Onn Malaysia (UTHM)**.
 
+I build web-based management systems: booking, asset tracking, risk assessment and reporting tools.
+
+- 🏛️ Developing and maintaining in-house systems at UTHM
 - 🛠️ Currently building internal systems with **PHP (CodeIgniter)**, **JavaScript** and **MySQL**
 - 📱 Background in mobile development (**Java**, **Python / FastAPI**)
 
